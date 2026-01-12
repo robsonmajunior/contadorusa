@@ -1,0 +1,5 @@
+{
+  "name": "Secure Client Portal",
+  "description": "A secure portal for individual and corporate clients to manage documents, track tax information, and interact with their financial services provider.",
+  "requestFramePermissions": []
+}
